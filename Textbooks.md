@@ -7,3 +7,4 @@ All these are different versions of same textbook
 ### [The CORE Project](http://www.core-econ.org/) Textbooks
 - [Doing Economics - Empirical Projects](http://www.core-econ.org/doing-economics/)
 - [Economy, Society, and Public Policy](http://www.core-econ.org/espp/book/text/0-3-contents.html)
+

@@ -23,14 +23,13 @@ Semi-random collection of links to articles, videos and visualizations arranged 
 ### Robots
 
 - [Robots have been about to take all the jobs for more than 200 years](https://timeline.com/robots-have-been-about-to-take-all-the-jobs-for-more-than-200-years-5c9c08a2f41d)  Collection of news headlines going back 200 years..
-
--[How Technology Wrecks the Middle Class](https://opinionator.blogs.nytimes.com/2013/08/24/how-technology-wrecks-the-middle-class/?_php=true&_type=blogs&_r=0#more-148365)  Autor and Dorn
+- [How Technology Wrecks the Middle Class](https://opinionator.blogs.nytimes.com/2013/08/24/how-technology-wrecks-the-middle-class/?_php=true&_type=blogs&_r=0#more-148365)  Autor and Dorn
 
 ### Property Rights, Sharing Economy
 
 - [With Hundreds of Millions of Dollars Burned, the Dockless Bike Sharing Market is Imploding](https://www.forbes.com/sites/evgenytchebotarev/2017/12/16/with-hundreds-of-millions-of-dollars-burned-the-dockless-bike-sharing-market-is-imploding/#51a10f9b543b)
 
-- Uber [1](https://www.nytimes.com/2017/09/10/nyregion/new-york-taxi-medallions-uber.html), [2](http://www.slate.com/articles/technology/technocracy/2011/12/uber_car_service_exposing_the_idiocy_of_american_city_taxi_regulations_.html), [3](http://www.washingtonpost.com/blogs/wonkblog/wp/2014/06/20/taxi-medallions-have-been-the-best-investment-in-america-for-years-now-uber-may-be-changing-that/)
+- Uber articles: [1](https://www.nytimes.com/2017/09/10/nyregion/new-york-taxi-medallions-uber.html), [2](http://www.slate.com/articles/technology/technocracy/2011/12/uber_car_service_exposing_the_idiocy_of_american_city_taxi_regulations_.html), [3](http://www.washingtonpost.com/blogs/wonkblog/wp/2014/06/20/taxi-medallions-have-been-the-best-investment-in-america-for-years-now-uber-may-be-changing-that/)
 
 ### Taxes
 
