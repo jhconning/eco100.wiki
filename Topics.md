@@ -37,6 +37,8 @@ Semi-random collection of links to articles, videos and visualizations arranged 
 
 ### Trade
 
+- [What is the Trade Deficit?](https://www.nytimes.com/2018/06/09/upshot/what-is-the-trade-deficit.html)  Neil Irwin in the NYTimes. "It’s not a scorecard, and reducing it won’t necessarily be good for jobs."
+
 - Jonathan's [bookmarks on Trade](https://www.diigo.com/profile/jhconn?query=%23trade)
 
 ### Teaching ideas
