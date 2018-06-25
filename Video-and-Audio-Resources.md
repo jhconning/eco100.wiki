@@ -1,6 +1,7 @@
 ## Economics Video Resources
 - [Marginal Revolution University](https://www.mruniversity.com/). Videos by topic listed [here](https://www.mruniversity.com/)
 - [Khan Academy Economics](https://www.khanacademy.org/economics-finance-domain)
+--[CORE Econ resources](https://www.core-econ.org/resources/) including [videos](https://www.youtube.com/channel/UCJwyco0N44XMYA5SpnHNIXg) .. (e.g. 
 
 ## Podcasts
 
@@ -10,3 +11,15 @@
 - Freakonomics Radio
 - Marketplace
 - EconTalk
+
+## By Topic
+
+-- Imperfect competition, barriers to entry and Price discrimination [in NYC Fulton fish market](https://www.youtube.com/watch?v=5hJF8zNJg5I)
+
+-- [Matching Markets](https://www.youtube.com/watch?v=r7vzgexzXOk) -- Alvin Roth on matching/relationship markets, kidney transplantations
+
+### Patents
+-- [How copyright improved Italain Opera](https://www.youtube.com/watch?v=F_W1V673YJg)  -- 4:37. More and better operas in Italian states with patent.
+
+### Macro
+-- [Banking and leverage](https://www.youtube.com/watch?v=HYxJeuGzXAo) -- Adnan Admati on banking crisis and regulation
