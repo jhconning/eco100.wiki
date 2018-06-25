@@ -1,7 +1,7 @@
 ## Economics Video Resources
 - [Marginal Revolution University](https://www.mruniversity.com/). Videos by topic listed [here](https://www.mruniversity.com/)
 - [Khan Academy Economics](https://www.khanacademy.org/economics-finance-domain)
---[CORE Econ resources](https://www.core-econ.org/resources/) including [videos](https://www.youtube.com/channel/UCJwyco0N44XMYA5SpnHNIXg) .. (e.g. 
+- [CORE Econ resources](https://www.core-econ.org/resources/) including [videos](https://www.youtube.com/channel/UCJwyco0N44XMYA5SpnHNIXg) .. (e.g. 
 
 ## Podcasts
 
