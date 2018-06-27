@@ -3,4 +3,7 @@
 - [[Textbooks]] 
 - [[Video and Audio Resources]]
 - [[Topics]]
+- [[Class_Activities]]
+- [[Miscellaneous_readings]]
+
 
