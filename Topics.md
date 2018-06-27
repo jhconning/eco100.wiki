@@ -44,3 +44,24 @@ Semi-random collection of links to articles, videos and visualizations arranged 
 ### Teaching ideas
 
 - [10 ways to use polls in classroom](https://blog.acadly.com/10-ways-to-use-polls-in-your-classroom-dc9f534e5669)
+
+### Supply and Demand
+- [Why you can't get a taxi when it's raining](http://nymag.com/daily/intelligencer/2014/11/why-you-cant-get-a-taxi-when-its-raining.html)  Some supply and demand but also behavioral
+
+- [This is how Uber’s surge pricing is supposed to work—if the company isn’t lying to you](https://qz.com/283886/this-is-why-ubers-surge-pricing-works-if-the-company-isnt-lying-to-you/)
+
+### Behavioral
+
+- [How games, phones, and other tech innovations are changing the labor force](http://review.chicagobooth.edu/economics/2016/article/video-killed-radio-star?adbsc=social_20160905_65598496&adbid=772816206399025153&adbpl=tw&adbpr=1702155980)  Related [news story](http://www.chicagotribune.com/business/ct-video-games-jobs-emploment-20160923-story.html) on Men's labor supply.
+
+### Data 
+- [Why you can't get a taxi when its raining](http://nymag.com/daily/intelligencer/2014/11/why-you-cant-get-a-taxi-when-its-raining.html) 
+
+### Auctions
+https://www.youtube.com/watch?v=KW0eUrUiyxo
+
+https://priceonomics.com/the-spectrum-auction-how-economists-saved-the-day/
+
+### Syllabi with good links
+
+- [This one](https://docs.google.com/viewer?url=http%3A%2F%2Frossmilton.com%2FsylECON815_2017SpringwReading.pdf)
