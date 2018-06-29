@@ -2,3 +2,9 @@
 by Greg Delemeester and Jurgen Brauer
 
 - [Class Ex](https://classex.uni-passau.de/bin/) -- free online economics games
+
+An assignment to understand the determinants of equilibrium price variation -- 
+
+Instructions and description are posted somewhere on Sapling with a link to a Google sheet: https://docs.google.com/spreadsheets/d/1hibtD-xcfn20Bmf8_Ts2IDVTG1K2ylQA30b63z2ODpA/edit?usp=sharing
+
+Students would copy the sheet to their google account (requires an account).  They would collect data and fill the values in. Statistics would be calculated automatically.  Then, they would enter the statistics (6 numbers) + the names of each of the 3 products into a Google form: https://goo.gl/forms/PkIeRfrcOAJHcwI73 . 
