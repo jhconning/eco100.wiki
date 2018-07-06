@@ -73,6 +73,8 @@ https://priceonomics.com/the-spectrum-auction-how-economists-saved-the-day/
 
 ### Development 
 
+- [Our World in Data](https://ourworldindata.org/global-education-slides) -- Charts showing development indicators over time. This link is to 7 education slide decks.
+
 - Mosquito nets
 
 ### Economists/Thinkers
