@@ -73,7 +73,9 @@ https://priceonomics.com/the-spectrum-auction-how-economists-saved-the-day/
 
 ### Development 
 
-- [Our World in Data](https://ourworldindata.org) -- Charts showing development indicators over time.  
+- [Our World in Data](https://ourworldindata.org) -- Charts showing development indicators over time.  A few highlights:
+    - [Life Expectancy over time](https://slides.ourworldindata.org/global-health/#/Life-Expectancy-cumulative-chart-1800-to-2012)
+    - [Visual History of World Poverty](https://slides.ourworldindata.org/world-poverty/#/title-slide)
 
 - Mosquito nets
 
