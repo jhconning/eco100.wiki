@@ -7,10 +7,10 @@
 
 - [Podcasts in Macroeconomics](https://community.macmillan.com/community/the-economics-community/blog/2015/12/11/using-planet-money-podcasts-in-macroeconomics) -- suggestions from Cowen/Tabarok
 
-- Planet Money
-- Freakonomics Radio
+- [NPR's Planet Money](https://www.npr.org/sections/money/)
+- [Freakonomics Radio](http://freakonomics.com/)
 - Marketplace
-- EconTalk
+- [EconTalk](http://www.econtalk.org/)
 - [Pessimists Podcast](https://www.pessimists.co/)  - the fears people had about innovations.
 
 ## By Topic
