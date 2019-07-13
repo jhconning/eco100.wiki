@@ -16,6 +16,8 @@
 
 ## Interesting Episodes By Topic
 
+-- Behavioral Economics (a curated list of podcast episodes [here](https://player.fm/podcasts/Behavioral%2520Economics) )
+
 -- Imperfect competition, barriers to entry and Price discrimination [in NYC Fulton fish market](https://www.youtube.com/watch?v=5hJF8zNJg5I)
 
 -- [Matching Markets](https://www.youtube.com/watch?v=r7vzgexzXOk) -- Alvin Roth on matching/relationship markets, kidney transplantations
