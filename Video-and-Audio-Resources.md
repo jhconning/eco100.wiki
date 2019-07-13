@@ -11,9 +11,10 @@
 - [Freakonomics Radio](http://freakonomics.com/)
 - Marketplace
 - [EconTalk](http://www.econtalk.org/)
+- [Trade Talks Podcast](https://www.tradetalkspodcast.com/) 
 - [Pessimists Podcast](https://www.pessimists.co/)  - the fears people had about innovations.
 
-## By Topic
+## Interesting Episodes By Topic
 
 -- Imperfect competition, barriers to entry and Price discrimination [in NYC Fulton fish market](https://www.youtube.com/watch?v=5hJF8zNJg5I)
 
