@@ -1,9 +1,10 @@
 ## Economics Video Resources
 - [Marginal Revolution University](https://www.mruniversity.com/). Videos by topic listed [here](https://www.mruniversity.com/)
+   - Josh Angrist's [Mastering Econometrics](https://mru.org/mastering-econometrics)
 - [Khan Academy Economics](https://www.khanacademy.org/economics-finance-domain)
 - [CORE Econ resources](https://www.core-econ.org/resources/) including [videos](https://www.youtube.com/channel/UCJwyco0N44XMYA5SpnHNIXg) .. (e.g. 
 
-## Podcasts
+## Audio Podcasts
 
 - [Podcasts in Macroeconomics](https://community.macmillan.com/community/the-economics-community/blog/2015/12/11/using-planet-money-podcasts-in-macroeconomics) -- suggestions from Cowen/Tabarok
 
