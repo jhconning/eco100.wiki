@@ -4,6 +4,7 @@
 - [[Video and Audio Resources]]
 - [[Topics]]
 - [[Class_Activities]]
+- [[jupyter notebooks]]
  
 
 
