@@ -14,6 +14,7 @@
 - [EconTalk](http://www.econtalk.org/)
 - [Trade Talks Podcast](https://www.tradetalkspodcast.com/) 
 - [Pessimists Podcast](https://www.pessimists.co/)  - the fears people had about innovations.
+- [Economate](https://www.youtube.com/channel/UCV7OupzIpYe9oIn_QSlyfJw) -- youtube channel that animates explanations of economics research papers.
 
 ## Interesting Episodes By Topic
 
