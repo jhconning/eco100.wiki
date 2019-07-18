@@ -3,6 +3,7 @@
    - Josh Angrist's [Mastering Econometrics](https://mru.org/mastering-econometrics)
 - [Khan Academy Economics](https://www.khanacademy.org/economics-finance-domain)
 - [CORE Econ resources](https://www.core-econ.org/resources/) including [videos](https://www.youtube.com/channel/UCJwyco0N44XMYA5SpnHNIXg) .. (e.g. 
+- [Econimate](https://www.youtube.com/channel/UCV7OupzIpYe9oIn_QSlyfJw) -- youtube channel that animates explanations of economics research papers.
 
 ## Audio Podcasts
 
@@ -14,7 +15,6 @@
 - [EconTalk](http://www.econtalk.org/)
 - [Trade Talks Podcast](https://www.tradetalkspodcast.com/) 
 - [Pessimists Podcast](https://www.pessimists.co/)  - the fears people had about innovations.
-- [Economate](https://www.youtube.com/channel/UCV7OupzIpYe9oIn_QSlyfJw) -- youtube channel that animates explanations of economics research papers.
 
 ## Interesting Episodes By Topic
 
