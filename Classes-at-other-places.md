@@ -1,1 +1,2 @@
-[Raj Chetty at Stanford](https://opportunityinsights.org/course/)
+- [Raj Chetty at Stanford](https://opportunityinsights.org/course/).  A [writeup at Quartz](https://qz.com/1103806/a-pioneering-economics-class-is-tackling-social-justice-issues-with-big-data-and-women-and-minorities-are-enrolling-in-droves/)
+-
