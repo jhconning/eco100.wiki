@@ -1,4 +1,6 @@
-## Economics Video Resources
+A still quite incomplete and unstructured list of audio and video resources for learning economics.
+
+## Economics Videos 
 - [Marginal Revolution University](https://www.mruniversity.com/). Videos by topic listed [here](https://www.mruniversity.com/)
    - Josh Angrist's [Mastering Econometrics](https://mru.org/mastering-econometrics)
 - [Khan Academy Economics](https://www.khanacademy.org/economics-finance-domain)
