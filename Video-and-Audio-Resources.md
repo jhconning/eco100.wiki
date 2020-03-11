@@ -22,7 +22,7 @@ A still quite incomplete and unstructured list of audio and video resources for 
 
 ## Interesting Episodes By Topic
 
-Playlists and other random audio/video links I've come across that delve into a particular narrow topic.
+Playlists and other random audio/video links I've come across that delve into a particular narrow topic. Very incomplete and not meant to promote one view over another.
 
 -- Minimum Wage Debates: 
   - NBC news summarizes Card Krueger NJ/PA study and more recent work
