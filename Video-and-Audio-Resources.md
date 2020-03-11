@@ -4,7 +4,7 @@
 - [Khan Academy Economics](https://www.khanacademy.org/economics-finance-domain)
 - [CORE Econ resources](https://www.core-econ.org/resources/) including [videos](https://www.youtube.com/channel/UCJwyco0N44XMYA5SpnHNIXg) .. (e.g. 
 - [Econimate](https://www.youtube.com/channel/UCV7OupzIpYe9oIn_QSlyfJw) -- youtube channel that animates explanations of economics research papers.
-
+- [Crash Course Economics](https://www.youtube.com/playlist?list=PL8dPuuaLjXtPNZwz5_o_5uirJ8gQXnhEO)
 ## Audio Podcasts
 
 - [Podcasts in Macroeconomics](https://community.macmillan.com/community/the-economics-community/blog/2015/12/11/using-planet-money-podcasts-in-macroeconomics) -- suggestions from Cowen/Tabarok
