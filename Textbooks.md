@@ -1,7 +1,7 @@
-There are three leading open-source textbook projects:
-- CORE-Econ Texbook (C)
-- OpenStax Textbook (S)
-- Minnesota Textbook (M)
+There are three leading open-source textbook projects, all of which are getting better:
+- CORE-Econ Texbook (C) -described below.
+- OpenStax Textbook (S) (e.g. [Principles of Micro](https://openstax.org/books/principles-microeconomics-2e/pages/1-introduction))
+- Minnesota [Principles of Economics](https://open.lib.umn.edu/principleseconomics/) Textbook (M)
 
 This [BU course](http://sites.bu.edu/manove-ec101/schedule/) uses chapters from all three, which he describes [here](http://sites.bu.edu/manove-ec101/course-information/textbook/)
   
