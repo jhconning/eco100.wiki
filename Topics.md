@@ -1,4 +1,4 @@
-Semi-random collection of links to articles, videos and visualizations arranged loosely by topic.
+A disorganized collection of links to articles, videos and visualizations arranged loosely by topic.
 
 ### Data analysis
 
